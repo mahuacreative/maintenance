@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="jv"> <!-- Menggunakan atribut lang="jv" untuk bahasa Jawa -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ngapunten nggih</title>
+    <!-- Google Font - Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Desain dasar simple modern elegant */
+        body {
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            /* Background putih bersih */
+            background: #ffffff;
+            color: #2d3748; /* Teks abu-abu gelap */
+            text-align: center;
+            overflow: auto;
+            position: relative;
+        }
+
+        /* Container untuk konten utama simple modern elegant */
+        .container {
+            background-color: #ffffff; /* Putih bersih */
+            padding: 50px 70px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Bayangan halus */
+            border: 1px solid #e2e8f0; /* Border abu-abu muda */
+            max-width: 700px;
+            width: 90%;
+            position: relative;
+            z-index: 1;
+            animation: fadeInScale 0.9s ease-out forwards;
+        }
+
+        /* Animasi muncul */
+        @keyframes fadeInScale {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        /* Styling untuk ikon/ilustrasi */
+        .illustration {
+            font-size: 6.5em;
+            margin-bottom: 25px;
+            display: inline-block;
+            animation: float 3s ease-in-out infinite, rotate 5s linear infinite;
+            color: #ffd700; /* Kuning */
+        }
+
+        /* Animasi melayang */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* Animasi rotasi */
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* Styling untuk judul utama */
+        h1 {
+            font-size: 3.4em;
+            margin-bottom: 15px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #38a169; /* Hijau */
+        }
+
+        /* Styling untuk paragraf teks */
+        p {
+            font-size: 1.25em;
+            line-height: 1.7;
+            margin-bottom: 30px;
+            font-weight: 300;
+            max-width: 550px;
+            margin-left: auto;
+            margin-right: auto;
+            color: #2f855a; /* Hijau gelap */
+        }
+
+        /* Styling untuk informasi kontak */
+        .contact-info {
+            font-size: 1em;
+            margin-top: 45px;
+            color: #2f855a; /* Hijau gelap */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .contact-info p {
+            margin-bottom: 25px;
+            font-size: 1em;
+            color: #2f855a;
+        }
+
+        /* Styling untuk tombol WhatsApp */
+        .whatsapp-btn {
+            display: inline-flex;
+            align-items: center;
+            background-color: #48bb78; /* Hijau */
+            color: #ffffff;
+            padding: 13px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.15em;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(72, 187, 120, 0.3);
+            gap: 12px;
+        }
+
+        .whatsapp-btn:hover {
+            background-color: #38a169;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(72, 187, 120, 0.4);
+        }
+
+        .whatsapp-btn .icon {
+            font-size: 1.5em;
+            line-height: 1;
+            color: #ffffff;
+            margin-bottom: 0;
+        }
+
+        /* Media queries untuk responsivitas */
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 30px;
+                width: 95%;
+            }
+            h1 {
+                font-size: 2.8em;
+            }
+            p {
+                font-size: 1.15em;
+            }
+            .illustration {
+                font-size: 5.5em;
+            }
+            .whatsapp-btn {
+                padding: 12px 25px;
+                font-size: 1.05em;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 20px;
+            }
+            h1 {
+                font-size: 2.2em;
+            }
+            p {
+                font-size: 1.05em;
+                margin-bottom: 25px;
+            }
+            .illustration {
+                font-size: 4.5em;
+                margin-bottom: 20px;
+            }
+            .contact-info {
+                margin-top: 35px;
+            }
+            .whatsapp-btn {
+                padding: 10px 20px;
+                font-size: 1em;
+            }
+            .whatsapp-btn .icon {
+                font-size: 1.3em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="illustration">⚙️</div> <!-- Gear kuning -->
+        <h1>Website Ipun Saweg Dipun Benaaken</h1>
+        <p>Nyuwun pangapunten saha sabaripun nggih. Kulo sak rencangan saweg nindakaken pamarsudi ageng kangge ngaturaken pengalaman ingkang langkung sae kagem panjenengan.</p>
+        <p>InsyaAllah mboten dangu malih, saged kabuka kanthi fitur-fitur enggal lan tampilan ingkang langkung seger. Kulo sak rencangan remen sanget menawi saged kepanggih panjenengan malih!</p>
+        
+        <div class="contact-info">
+            <p>Menawi wonten pitakenan ingkang wigati, saged hubungi lumantar:</p>
+            <!-- Tombol WhatsApp -->
+            <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="whatsapp-btn">
+                <span class="icon">💬</span> Kirim Pesen via WhatsApp
+            </a>
+        </div>
+    </div>
+</body>
+</html>
